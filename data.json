@@ -1,0 +1,377 @@
+[
+  {
+    "nome": "Meridian 59",
+    "descricao": "Considerado o primeiro MMORPG 3D, seu impacto foi estabelecer o modelo de assinatura mensal e a ideia de um mundo online persistente para um público mais amplo, sendo o precursor de gigantes como EverQuest e WoW.",
+    "ano": 1996,
+    "link": "https://www.meridian59.com/",
+    "imagem": "https://www.meridian59.com/images/og_image_default.png"
+  },
+  {
+    "nome": "Ultima Online",
+    "descricao": "Popularizou o gênero com sistemas sociais e econômicos complexos. Seu impacto social foi imenso, criando narrativas emergentes geradas por jogadores e iniciando debates sobre ética e comportamento em mundos virtuais.",
+    "ano": 1997,
+    "link": "https://uo.com/",
+    "imagem": "https://cdn2.steamgriddb.com/grid/a2b711ab2f7170e7bfd1f0cf902f02a5.png"
+  },
+  {
+    "nome": "Asheron's Call",
+    "descricao": "Inovou com um sistema de lealdade entre jogadores e atualizações de conteúdo mensais, estabelecendo um novo padrão para jogos como serviço (live service) e mostrando um modelo diferente de estrutura social e narrativa.",
+    "ano": 1999,
+    "link": "https://asheron.fandom.com/wiki/Asheron%27s_Call_Wiki",
+    "imagem": "https://gloriousporpoise.com/wp-content/uploads/2017/01/asheronscall.jpg"
+  },
+  {
+    "nome": "Anarchy Online",
+    "descricao": "Um dos primeiros MMORPGs de ficção científica, seu impacto foi ser um dos pioneiros no modelo 'free-to-play' com publicidade no jogo, uma lição sobre lançamentos problemáticos e a subsequente redenção da marca.",
+    "ano": 2001,
+    "link": "https://www.anarchy-online.com/",
+    "imagem": "https://gaming-cdn.com/images/products/15574/orig/anarchy-online-pc-game-steam-cover.jpg?v=1702905168"
+  },
+  {
+    "nome": "Dark Age of Camelot",
+    "descricao": "Seu maior impacto foi a popularização do combate em larga escala 'Reino vs. Reino' (RvR), influenciando diretamente os sistemas de PvP de muitos MMOs futuros, incluindo os campos de batalha de World of Warcraft.",
+    "ano": 2001,
+    "link": "https://darkageofcamelot.com/",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7wUWNO0IiQMJPq1OXSV0mg3gLTLjb5DSG4aKFKOwWwvUpefCvUhjG5MxGtJBNse-qngc&usqp=CAU"
+  },
+  {
+    "nome": "EVE Online",
+    "descricao": "Seu impacto social é único: um universo persistente com economia, política e guerras totalmente controladas pelos jogadores. Tornou-se um estudo de caso sobre sociedades digitais e comportamento humano em larga escala.",
+    "ano": 2003,
+    "link": "https://www.eveonline.com/",
+    "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8500/c8005f8acbb1e8c7ad990e95668497904c86a855/capsule_616x353.jpg?t=1762425416"
+  },
+  {
+    "nome": "Albion Online",
+    "descricao": "Revitalizou o conceito de um MMORPG sandbox com uma economia totalmente movida por jogadores, onde cada item é fabricado por alguém. Seu impacto foi provar a viabilidade de um MMO multiplataforma (PC e mobile) com um único servidor.",
+    "ano": 2017,
+    "link": "https://albiononline.com/",
+    "imagem": "https://i.ytimg.com/vi/YM3c90leQFU/maxresdefault.jpg"
+  },
+  {
+    "nome": "World of Warcraft",
+    "descricao": "Um MMORPG de fantasia que domina o mercado há quase duas décadas, conhecido por seu vasto conteúdo e complexo ecossistema de servidores.",
+    "ano": 2004,
+    "imagem":"https://www.dexerto.com/cdn-image/wp-content/uploads/2022/12/02/World-of-Warcraft-2022-feature-image-e1704636262315.jpg",
+    "link": "https://worldofwarcraft.blizzard.com/",
+    "tags": [
+      "Servidores shardizados",
+      "Otimização de rede",
+      "Balanceamento dinâmico",
+      "Backend Java"
+    ]
+  },
+  {
+    "nome": "Runescape",
+    "descricao": "Um MMORPG de fantasia medieval conhecido por sua mecânica sandbox, sistema de habilidades extenso e longevidade.",
+    "ano": 2001,
+    "imagem":"https://gamezo.gg/wp-content/uploads/2021/11/RuneScape-logo.jpg",
+    "link": "https://www.runescape.com/",
+    "tags": [
+      "Low-latency networking",
+      "Cross-platform Java",
+      "Autenticação JWT",
+      "Monolítico refatorado"
+    ]
+  },
+  {
+    "nome": "Guild Wars 2",
+    "descricao": "Focado em eventos dinâmicos e combates fluidos, utiliza um sistema de 'megaserver' para agrupar jogadores de forma mais eficiente.",
+    "ano": 2012,
+    "imagem":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284210/header.jpg?t=1752595974",
+    "link": "https://www.guildwars2.com/",
+    "tags": [
+      "Sistema MegaServer",
+      "Engine proprietária C++",
+      "Gerenciamento de recursos",
+      "Computação em nuvem"
+    ]
+  },
+  {
+    "nome": "Final Fantasy XIV",
+    "descricao": "Conhecido por sua história rica e sua recuperação bem-sucedida após um relançamento massivo (A Realm Reborn).",
+    "ano": 2013,
+    "imagem":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39210/47a2e4f5387b9ac6ef19716df44127fccd746ca2/capsule_616x353.jpg?t=1760606311",
+    "link": "https://na.finalfantasyxiv.com/",
+    "tags": [
+      "API RESTful",
+      "Banco de dados distribuído",
+      "DevOps",
+      "Sistema de classes dinâmico"
+    ]
+  },
+  {
+    "nome": "The Elder Scrolls Online",
+    "descricao": "Um MMORPG que se passa no universo de The Elder Scrolls, apresentando uma narrativa ramificada e vastos ambientes exploráveis.",
+    "ano": 2014,
+    "imagem":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/306130/84d80ea3db5f3dd6f9c135eb3d2a05027d7c06f0/capsule_616x353.jpg?t=1758307361",
+    "link": "https://www.elderscrollsonline.com/",
+    "tags": [
+      "Motor HeroEngine modificado",
+      "Microserviços",
+      "Cache distribuído",
+      "Escalabilidade horizontal"
+    ]
+  },
+  {
+    "nome": "Lineage II",
+    "descricao": "Um MMORPG de fantasia que influenciou profundamente o mercado asiático, conhecido por seus sistemas complexos de PvP e cerco de castelos.",
+    "ano": 2003,
+    "imagem":"https://eu.4game.com/lineage2eu/share-1024x512.jpg",
+    "link": "https://www.lineage2.com/",
+    "tags": [
+      "Gráficos Unreal Engine 2",
+      "Middleware de servidor",
+      "Transações ACID",
+      "Bancos de dados SQL"
+    ]
+  },
+  {
+    "nome": "Star Wars: The Old Republic",
+    "descricao": "Um MMORPG com foco pesado em narrativa e dublagem, oferecendo escolhas morais que afetam a história do jogador.",
+    "ano": 2011,
+    "imagem":"https://www.comicsbeat.com/wp-content/uploads/2021/11/star-wars-the-old-republic-steam-1024x576.jpg.webp",
+    "link": "https://www.swtor.com/",
+    "tags": [
+      "Narrativa ramificada",
+      "Armazenamento NoSQL",
+      "Pipeline de animação",
+      "Localização de conteúdo"
+    ]
+  },
+  {
+    "nome": "Black Desert Online",
+    "descricao": "Conhecido por seu sistema de combate de ação fluida, gráficos de alta fidelidade e vasto sistema de vida (life skills).",
+    "ano": 2014,
+    "imagem":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/af4dbaf8e712b209d17d37d4f63fabea1c6fbb3f/capsule_616x353.jpg?t=1758315448",
+    "link": "https://www.naeu.playblackdesert.com/",
+    "tags": [
+      "Otimização de malha",
+      "Simulação de física",
+      "Anti-cheat lado do servidor",
+      "Renderização avançada"
+    ]
+  },
+  {
+    "nome": "Tera",
+    "descricao": "Um dos pioneiros no combate de ação não-alvejado (non-target) em 3D, exigindo mira e esquiva ativas dos jogadores.",
+    "ano": 2011,
+    "imagem":"https://gaming-cdn.com/images/products/79/616x353/tera-pc-jogo-steam-cover.jpg?v=1747237771",
+    "link": "https://tera.glowgames.com.br/",
+    "tags": [
+      "Combate non-target",
+      "Unreal Engine 3",
+      "Lógica de servidor multithread",
+      "Modelagem 3D high-poly"
+    ]
+  },
+  {
+    "nome": "Ragnarok Online",
+    "descricao": "Um clássico sul-coreano que combina gráficos 2D spriteados com ambientes 3D, focado em grinding e socialização.",
+    "ano": 2002,
+    "imagem":"https://wp.logos-download.com/wp-content/uploads/2023/02/Ragnarok_Online_Logo.png",
+    "link": "https://playragnarokonline.com/",
+    "tags": [
+      "Sprites 2D/3D híbrido",
+      "Low bandwidth requirement",
+      "Sistema de chat em tempo real",
+      "Frontend SDL"
+    ]
+  },
+  {
+    "nome": "Lost Ark",
+    "descricao": "Um MMORPG de ação isométrico que se tornou um sucesso global, notável por suas raids complexas e combate cinematográfico.",
+    "ano": 2019,
+    "imagem":"https://gaming-cdn.com/images/products/645/orig/lost-ark-pc-jogo-steam-cover.jpg?v=1742311776",
+    "link": "https://www.playlostark.com/",
+    "tags": [
+      "Otimização DirectX 11",
+      "Escalabilidade de região",
+      "Sistema de filas assíncrono",
+      "Integração Anti-DDoS"
+    ]
+  },
+  {
+    "nome": "New World",
+    "descricao": "Desenvolvido pela Amazon Games, focado em PvP de grande escala, crafting e cerco territorial em um cenário colonial de fantasia.",
+    "ano": 2021,
+    "imagem":"https://cdn.dlcompare.com/game_tetiere/upload/gameimage/file/5f74-new_world.jpeg.webp",
+    "link": "https://www.newworld.com/",
+    "tags": [
+      "Motor Lumberyard/Open 3DE",
+      "Serviços AWS",
+      "World partition",
+      "Otimização de I/O",
+      "World Simulation"
+    ]
+  },
+  {
+    "nome": "Phantasy Star Online 2",
+    "descricao": "Um MMORPG japonês de ação com fortes elementos de ficção científica e alta customização de personagem.",
+    "ano": 2012,
+    "imagem":"https://cdn.wccftech.com/wp-content/uploads/2020/05/Phantasy-Star-Online-2-Keyart.jpg",
+    "link": "https://pso2.com/",
+    "tags": [
+      "Framework multiplataforma",
+      "Atualizações contínuas",
+      "Segurança de conta",
+      "Renderização deferred"
+    ]
+  },
+  {
+    "nome": "Blade & Soul",
+    "descricao": "Conhecido por seu estilo de arte influenciado por artes marciais e sistema de combate rápido, baseado em combos e 'wire-fu'.",
+    "ano": 2012,
+    "imagem":"https://assets.nuuvem.com/image/upload/t_product_sharing_banner/v1/products/5f0e4fd9a3f8b123c2b9961f/sharing_images/zqzgzxyochwwi7a822j7.jpg",
+    "link": "https://www.bladeandsoul.com/",
+    "tags": [
+      "Unreal Engine 4 migration",
+      "Sistema de combate baseado em frames",
+      "Otimização de latência",
+      "Integração de pagamento"
+    ]
+  },
+  {
+    "nome": "Path of Exile",
+    "descricao": "Um MMO misturado com fatores ARPG focado em mecânicas complexas de loot e personalização de build, com forte infraestrutura de servidor para ligas sazonais.",
+    "ano": 2013,
+    "imagem":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/7a67002ef9c07ecce9506caf5f74f2109d96c195/capsule_616x353.jpg?t=1763507667",
+    "link": "https://www.pathofexile.com/",
+    "tags": [
+      "Modelo F2P sustentável",
+      "Atualização incremental",
+      "Shaders personalizados",
+      "Sistema de loot procedural"
+    ]
+  },
+  {
+    "nome": "Defiance",
+    "descricao": "Um MMORPG de tiro em terceira pessoa integrado a uma série de televisão, focado em eventos dinâmicos massivos.",
+    "ano": 2013,
+    "imagem":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224600/header.jpg?t=1619719240",
+    "link": "https://fawkesgames.com/defiance/",
+    "tags": [
+      "Integração TV/Jogo",
+      "Infraestrutura escalável",
+      "Backend Python",
+      "Automação de testes"
+    ]
+  },
+  {
+    "nome": "WildStar",
+    "descricao": "Um MMORPG de ficção científica conhecido por seu estilo visual cartoon e seu sistema de 'telegraph' de combate complexo. (Descontinuado)",
+    "ano": 2014,
+    "imagem":"https://s1.mmommorpg.com/media/wide/wildstar-wide.jpg",
+    "link": "https://www.wildstar-online.com/ (Archive)",
+    "tags": [
+      "Estilo cartoon otimizado",
+      "Motor proprietário",
+      "Gerenciamento de memória",
+      "CI/CD"
+    ]
+  },
+  {
+    "nome": "City of Heroes",
+    "descricao": "Um MMORPG onde os jogadores criam super-heróis e combatem o crime em um ambiente urbano. Reconhecido por sua vasta customização. (Site criado por fãs, foi descontinuado)",
+    "ano": 2004,
+    "imagem":"https://backend.mmoculture.com/wp-content/uploads/2020/01/City-of-Heroes-image.png",
+    "link": "http://cityofheroes.ca/",
+    "tags": [
+      "Personalização de personagem robusta",
+      "Gerenciamento de sessões",
+      "Backend C++ legado",
+      "Arquitetura de microsserviços"
+    ]
+  },
+  {
+    "nome": "Vindictus",
+    "descricao": "Um MMORPG de ação baseado em instâncias, conhecido por sua física avançada e combate visceral.",
+    "ano": 2010,
+    "imagem":"https://m.media-amazon.com/images/M/MV5BNDM4YmNmYTMtMzhkNC00ZTU2LWE1NTQtOGMzNTcyMWVhNTY0XkEyXkFqcGc@._V1_.jpg",
+    "link": "https://vindictus.nexon.net/",
+    "tags": [
+      "Motor Source (modificado)",
+      "Física em tempo real (Havok)",
+      "Gerenciamento de ativos",
+      "Networking UDP"
+    ]
+  },
+  {
+    "nome": "Skyforge",
+    "descricao": "Um MMORPG de ficção científica/fantasia com um sistema de progressão flexível e forte foco em combate instanciado.",
+    "ano": 2015,
+    "imagem":"https://xboxpower-wp.s3.amazonaws.com/wp-content/uploads/2020/04/Skyforge-anivers%C3%A1rio-1.jpg",
+    "link": "https://store.steampowered.com/app/414530/Skyforge/",
+    "tags": [
+      "Troca de classes em tempo real",
+      "Otimização para SSD",
+      "Análise de dados (Analytics)",
+      "Deployment blue/green"
+    ]
+  },
+  {
+    "nome": "Revelation Online",
+    "descricao": "Um MMORPG chinês com um grande mundo aberto e foco em voo 3D e combate aéreo.",
+    "ano": 2015,
+    "imagem":"https://mmoculture.com/wp-content/uploads/2018/09/Revelation-Online.jpg",
+    "link": "https://store.steampowered.com/app/876330/Revelation_Online/",
+    "tags": [
+      "Voos 3D",
+      "Integração de voice chat",
+      "Segurança de dados",
+      "Sistema de telemetria"
+    ]
+  },
+  {
+    "nome": "Aion",
+    "descricao": "Um MMORPG de fantasia que se destacou por seu combate aéreo e a intensa guerra entre três facções.",
+    "ano": 2008,
+    "imagem":"https://www.mmoportugal.com/img/aion-logo.jpg",
+    "link": "https://aion.gameforge.com/",
+    "tags": [
+      "Gráficos CryEngine",
+      "Sistemas de facções",
+      "Otimização de GPU",
+      "Teste de carga (Load Testing)"
+    ]
+  },
+  {
+    "nome": "EverQuest",
+    "descricao": "Um dos primeiros MMORPGs 3D de sucesso, definindo muitos tropos do gênero, como o 'holy trinity' (tanque, healer, dps).",
+    "ano": 1999,
+    "imagem":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205710/capsule_616x353.jpg?t=1707933152",
+    "link": "https://www.everquest.com/",
+    "tags": [
+      "Pioneiro 3D",
+      "Lógica de servidor stateful",
+      "Legacy Code Management",
+      "Sistema de IA baseado em estado"
+    ]
+  },
+  {
+    "nome": "Secret World Legends",
+    "descricao": "Um MMORPG moderno de horror e mistério, conhecido por suas missões baseadas em quebra-cabeças e pesquisa no mundo real.",
+    "data_criacao": 2017,
+    "imagem":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/215280/capsule_616x353.jpg?t=1728917535",
+    "link": "https://www.secretworldlegends.com/",
+    "tags": [
+      "Narrativa moderna",
+      "Gerenciamento de eventos",
+      "Revisão de combate (Refactor)",
+      "Integração Steam"
+    ]
+  },
+  {
+    "nome": "Neverwinter",
+    "descricao": "Um MMORPG de ação ambientado no universo de Dungeons & Dragons, notável pelo sistema 'Foundry' de criação de conteúdo por usuários.",
+    "ano": 2013,
+    "imagem":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT976qBLihMEVNw-F0MaJ9pUApK8N3m-WQOXJBvtTmFSDSDd5z5AuRPrg7ZcDrmyYCjvg8&usqp=CAU",
+    "link": "https://www.arcgames.com/en/games/neverwinter",
+    "tags": [
+      "Integração PVE/PVP",
+      "Engine Cryptic",
+      "Sistema de inventário modular",
+      "Frontend C#"
+    ]
+  }
+]

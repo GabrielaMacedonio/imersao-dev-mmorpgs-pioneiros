@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+body {
+    /* Efeito de degradê do preto ao vermelho escuro, passando pelo cinza */
+    background: linear-gradient(to bottom, #000000, #2a2a2a, rgb(68, 4, 4));
+    background-attachment: fixed; /* Mantém o degradê fixo durante a rolagem */
+    color: #ffffff; /* Define a cor do texto para branco, para melhor contraste */
+    font-family: "Merriweather", serif;
+    margin: 0; /* Remove a margem externa padrão do corpo */
+    padding: 0; /* Remove o preenchimento interno padrão do corpo */
+}
+
+.cabecalho {
+    background-color: #333333; /* Define a cor de fundo do cabeçalho */
+    padding: 20px; /* Adiciona um preenchimento (espaçamento interno) de 20 pixels */
+    text-align: center; /* Centraliza o texto dentro do cabeçalho */
+}
+
+.imagem-cabecalho {
+    width: 100%; /* Faz a imagem ocupar toda a largura do cabeçalho */
+    max-height: 250px; /* Define uma altura máxima para o banner */
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+    object-position: center; /* Centraliza a imagem dentro do seu quadro */
+    border-radius: 8px; /* Adiciona bordas arredondadas */
+    margin-top: 15px; /* Adiciona um espaço entre o título e o banner */
+}
+
+.conteudo-principal {
+    padding: 20px; /* Adiciona um preenchimento (espaçamento interno) de 20 pixels */
+}
+
+.rodape {
+    background-color: #333333; /* Define a cor de fundo do rodapé */
+    padding: 15px; /* Adiciona um preenchimento (espaçamento interno) de 15 pixels */
+    text-align: center; /* Centraliza o texto dentro do rodapé */
+}
+
+.explicacao-mmorpg {
+    background-color: #2a2a2a; /* Um fundo ligeiramente diferente para destacar */
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 20px 30px;
+    margin: 0 20px 20px 20px; /* Espaçamento ao redor, com margem inferior para separar da grade */
+    text-align: center;
+}
+
+.explicacao-mmorpg h2 {
+    margin-top: 0;
+}
+
+.explicacao-mmorpg p {
+    line-height: 1.6; /* Melhora a legibilidade do texto */
+}
+
+.card-container {
+    display: grid;
+    /* Cria colunas responsivas: elas terão no mínimo 300px e se ajustarão para preencher o espaço */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px; /* Espaçamento entre os cards */
+    padding: 20px; /* Mantém o alinhamento com o restante do conteúdo */
+}
+
+.card {
+    background-color: #333; /* Cor de fundo para destacar o card */
+    border: 1px solid #444;
+    border-radius: 8px; /* Bordas arredondadas */
+    padding: 20px;
+    display: flex;
+    flex-direction: column; /* Organiza o conteúdo do card em coluna */
+    justify-content: space-between; /* Distribui o espaço verticalmente */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efeito suave na transição */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Move o card para cima ao passar o mouse */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Adiciona uma sombra para dar profundidade */
+}
+
+.card img {
+    width: 100%; /* Faz a imagem ocupar toda a largura do card */
+    border-radius: 8px 8px 0 0; /* Arredonda apenas os cantos superiores da imagem */
+    height: 180px; /* Define uma altura fixa para todas as imagens dos cards */
+    margin-bottom: 15px; /* Adiciona um espaço entre a imagem e o título */
+    object-fit: cover; /* Garante que a imagem cubra a área designada sem distorcer */
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.card a {
+    background-color: rgb(122, 5, 5);
+    color: #ffffff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 15px; /* Espaço acima do botão */
+    display: inline-block;
+}
